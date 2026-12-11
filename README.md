@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Demas Arvin 👋
+# Hi, I'm Demas Arvin
 
 **Full-stack engineer — TypeScript & React on the front end, Rust + Postgres on the back end.**
 
@@ -8,14 +8,14 @@ I build small, sharp web apps that solve real problems: a POS for warungs,
 a curated wedding-vendor directory, Instagram automation, and an open API for
 Indonesian administrative regions.
 
-📍 Indonesia &nbsp;·&nbsp; 💬 Indonesian / English
+Indonesia &nbsp;·&nbsp; Indonesian / English
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/demasarvin)
 [![GitHub followers](https://img.shields.io/github/followers/demasarvin?style=for-the-badge&color=181717&logo=github&logoColor=white)](https://github.com/demasarvin?tab=followers)
 
 </div>
 
-## 🔨 What I'm building
+## What I'm building
 
 | Project | What it does | Stack |
 | :--- | :--- | :--- |
@@ -27,7 +27,7 @@ Indonesian administrative regions.
 | **Toolbox** | Client-side file tools: image, PDF, OCR, QR — nothing leaves the browser | `TypeScript` `PWA` |
 | **[Silsilah](https://silsilah.demas.web.id)** | Family-tree web app for recording lineage and relatives | `TypeScript` `Astro` |
 
-## 🧰 Stack
+## Stack
 
 <div align="left">
 
@@ -46,7 +46,7 @@ Indonesian administrative regions.
 
 </div>
 
-## 📊 GitHub
+## GitHub
 
 <div align="center">
 
@@ -66,5 +66,5 @@ Indonesian administrative regions.
 ---
 
 <div align="center">
-<sub>Built with too much coffee and a mild Rust obsession ☕</sub>
+<sub>Built with too much coffee and a mild Rust obsession.</sub>
 </div>
