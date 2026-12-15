@@ -15,18 +15,6 @@ Indonesia &nbsp;·&nbsp; Indonesian / English
 
 </div>
 
-## What I'm building
-
-| Project | What it does | Stack |
-| :--- | :--- | :--- |
-| **[Wilayah](https://wilayah.demas.web.id)** | API data wilayah Indonesia + kode pos, with a fast searchable front end | `Rust` `axum` `SQLx` `SolidStart` |
-| **Dagang** | Kasir + pembukuan warung: HPP, stok, kasbon, laba bersih | `TypeScript` `React` |
-| **Wiwaha** | SaaS undangan digital: template, RSVP, buku tamu, amplop digital | `TypeScript` `Astro` |
-| **Sapa** | Otomasi Instagram: auto-post, auto-balas komentar, auto-DM | `Rust` `Svelte` |
-| **Tabur** | Scheduler posting Instagram & Threads | `Rust` `Svelte` |
-| **Toolbox** | Client-side file tools: image, PDF, OCR, QR — nothing leaves the browser | `TypeScript` `PWA` |
-| **[Silsilah](https://silsilah.demas.web.id)** | Family-tree web app for recording lineage and relatives | `TypeScript` `Astro` |
-
 ## Stack
 
 <div align="left">
